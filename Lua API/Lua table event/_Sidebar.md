@@ -1,0 +1,4 @@
+- [Home](https://github.com/BigETI/libmoonlightcontroller/wiki)
+---
+- [event.invoke(name)](Lua%20function%20event.invoke)
+- [event.register(name, func)](Lua%20function%20event.register)

@@ -1,0 +1,3 @@
+- [Home](https://github.com/BigETI/libmoonlightcontroller/wiki)
+---
+- [runtime.exit()](Lua%20function%20runtime.exit)

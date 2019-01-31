@@ -1,0 +1,49 @@
+# *MoonlightController::EXInputBatteryType_Disconnected*
+This enumerator item represents a disconnected XInput battery.
+
+## Syntax
+```CPP
+MoonlightController::EXInputBatteryType_Disconnected
+```
+
+## Returns
+[MoonlightController::EXInputBatteryType](C++%20enumerator%20MoonlightController.EXInputBatteryType) => Disconnected XInput battery
+
+## Example
+```CPP
+using namespace std;
+using namespace MoonlightController;
+
+map<EXInputBatteryType, string> batteryTypes =
+{
+    { EXInputBatteryType_Disconnected, "Disconnected" },
+    { EXInputBatteryType_Wired, "Wired" },
+    { EXInputBatteryType_Alkaline, "Alkaline" },
+    { EXInputBatteryType_NiMH, "Nickel metal hybrid" },
+    { EXInputBatteryType_Unknown, "Unknown" }
+};
+
+vector<string> batteryLevel =
+{
+    "Empty",
+    "Low",
+    "Medium",
+    "Full"
+};
+
+XInputBatteryInformation gamepad_battery_information, headset_battery_information;
+XInputController xinput_controller;
+for (int i(0); i < XInputController::MaxControllers; i++)
+{
+    if (xinput_controller.IsConnected(i))
+    {
+        xinput_controller.GetBatteryInformation(i, EXInputBatteryDeviceType_Gamepad, gamepad_battery_information);
+        xinput_controller.GetBatteryInformation(i, EXInputBatteryDeviceType_Headset, headset_battery_information);
+        cout << "Controller " << (i + 1) << ":" << endl <<
+            "\tGamepad battery type: \"" << batteryTypes[gamepad_battery_information.batteryType] << "\"" << endl <<
+            "\tGamepad battery level: \"" << batteryLevel[gamepad_battery_information.batteryLevel] << "\"" << endl <<
+            "\tHeadset battery type: \"" << batteryTypes[headset_battery_information.batteryType] << "\"" << endl <<
+            "\tHeadset battery level: \"" << batteryLevel[headset_battery_information.batteryLevel] << "\"" << endl;
+    }
+}
+```

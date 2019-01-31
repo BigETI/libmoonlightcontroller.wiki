@@ -1,0 +1,14 @@
+- [Home](https://github.com/BigETI/libmoonlightcontroller/wiki)
+---
+- [MoonlightController::XInputController::XInputController()](C++%20constructor%20MoonlightController.XInputController.XInputController)
+---
+- [MoonlightController::XInputController::~XInputController()](C++%20destructor%20MoonlightController.XInputController.~XInputController)
+---
+- [bool MoonlightController::XInputController::IsConnected(int controllerID)](C++%20method%20MoonlightController.XInputController.IsConnected)
+- [MoonlightController::EXInputButtons MoonlightController::XInputController::GetButtons(int controllerID)](C++%20method%20MoonlightController.XInputController.GetButtons)
+- [float MoonlightController::XInputController::GetAxis(int controllerID, EXInputAxis axis)](C++%20method%20MoonlightController.XInputController.GetAxis)
+- [void MoonlightController::XInputController::SetVibration(int controllerID, float leftMotor, float rightMotor)](C++%20method%20MoonlightController.XInputController.SetVibration)
+- [void MoonlightController::XInputController::GetAudioDeviceIDs(int controllerID, std::wstring & renderDeviceID, std::wstring & captureDeviceID)](C++%20method%20MoonlightController.XInputController.GetAudioDeviceIDs)
+- [MoonlightController::XInputBatteryInformation & MoonlightController::XInputController::GetBatteryInformation(int controllerID, EXInputBatteryDeviceType batteryDeviceType, XInputBatteryInformation & batteryInformation)](C++%20method%20MoonlightController.XInputController.GetBatteryInformation)
+- [MoonlightController::XInputCapabilities & MoonlightController::XInputController::GetCapabilities(int controllerID, XInputCapabilities & capabilties)](C++%20method%20MoonlightController.XInputController.GetCapabilities)
+- [MoonlightController::XInputKeystroke & MoonlightController::XInputController::GetKeystroke(int controllerID, XInputKeystroke & keystroke)](C++%20method%20MoonlightController.XInputController.GetKeystroke)

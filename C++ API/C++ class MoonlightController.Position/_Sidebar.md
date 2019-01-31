@@ -1,0 +1,12 @@
+- [Home](https://github.com/BigETI/libmoonlightcontroller/wiki)
+---
+- [MoonlightController::Position::Position()](C++%20constructor%20MoonlightController.Position.Position)
+- [MoonlightController::Position::Position(const MoonlightController::Position & position)](C++%20constructor%20MoonlightController.Position.Position.2)
+- [MoonlightController::Position::Position(int x, int y)](C++%20constructor%20MoonlightController.Position.Position.3)
+---
+- [MoonlightController::Position::~Position()](C++%20destructor%20MoonlightController.Position.~Position)
+---
+- [int MoonlightController::Position::x](C++%20attribute%20MoonlightController.Position.x)
+- [int MoonlightController::Position::y](C++%20attribute%20MoonlightController.Position.y)
+---
+- [MoonlightController::Position & MoonlightController::Position::operator = (const MoonlightController::Position & position)](C++%20operator%20MoonlightController.Position.assign)

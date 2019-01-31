@@ -1,0 +1,7 @@
+- [Home](https://github.com/BigETI/libmoonlightcontroller/wiki)
+---
+- [MoonlightController::EXInputBatteryType_Alkaline](C++%20enumerator%20item%20MoonlightController.EXInputBatteryType_Alkaline)
+- [MoonlightController::EXInputBatteryType_Disconnected](C++%20enumerator%20item%20MoonlightController.EXInputBatteryType_Disconnected)
+- [MoonlightController::EXInputBatteryType_NiMH](C++%20enumerator%20item%20MoonlightController.EXInputBatteryType_NiMH)
+- [MoonlightController::EXInputBatteryType_Unknown](C++%20enumerator%20item%20MoonlightController.EXInputBatteryType_Unknown)
+- [MoonlightController::EXInputBatteryType_Wired](C++%20enumerator%20item%20MoonlightController.EXInputBatteryType_Wired)
