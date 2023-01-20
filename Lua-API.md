@@ -5,7 +5,7 @@ However it does not contain documentation for [the standard Lua library](https:/
 
 ## Tables
 - [event](Lua%20table%20event)
-- [keyboard](Lua%20table%20mouse)
+- [keyboard](Lua%20table%20keyboard)
 - [mouse](Lua%20table%20mouse)
 - [runtime](Lua%20table%20runtime)
 - [xinput](Lua%20table%20xinput)
